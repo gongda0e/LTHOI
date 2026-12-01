@@ -1,6 +1,6 @@
 # LT-HOI: Long-Term Composition of Human-Object Interactions (NeurIPS 2026)
 
-📄 [Paper (arXiv)](https://arxiv.org/pdf/2611.40241) &nbsp;|&nbsp; 🌐 [Project Page](https://gongda0e.github.io/LTHOI/)
+📄 [Paper (arXiv)](https://arxiv.org/abs/2611.40241) &nbsp;|&nbsp; 🌐 [Project Page](https://gongda0e.github.io/LTHOI/)
 
 This repository will provide the official implementation of our NeurIPS 2026 paper:
 
